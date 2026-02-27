@@ -278,6 +278,13 @@ export default function Dashboard() {
 
   return (
     <div className="min-h-screen bg-background">
+      <div className="w-full bg-muted/40 border-b border-border">
+        <div className="max-w-7xl mx-auto px-4 py-1.5 text-center">
+          <p className="text-xs text-muted-foreground tracking-wide" data-testid="text-tagline">
+            Made with &lt;3 by Sanjay
+          </p>
+        </div>
+      </div>
       <header className="border-b border-border sticky top-0 z-50 bg-background/80 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 py-4">
           <div className="flex items-center justify-between gap-4 flex-wrap">
