@@ -281,7 +281,7 @@ export default function Dashboard() {
       <div className="w-full bg-muted/40 border-b border-border">
         <div className="max-w-7xl mx-auto px-4 py-1.5 text-center">
           <p className="text-xs text-muted-foreground tracking-wide" data-testid="text-tagline">
-            Made with &lt;3 by Sanjay
+            Made with ❤️ by Sanjay
           </p>
         </div>
       </div>
