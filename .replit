@@ -37,3 +37,11 @@ author = "agent"
 task = "shell.exec"
 args = "npm run dev"
 waitForPort = 5000
+
+[userenv]
+
+[userenv.shared]
+FMP_API_KEY = "zZ5zECyopZEcPtKvkqlb1R52jv2vFusj"
+FINNHUB_API_KEY = "d22igc9r01qr7ajlkob0d22igc9r01qr7ajlkobg"
+ALPHAVANTAGE_API_KEY = "JQQUUJQRAX8TLXSM"
+MARKETSTACK_API_KEY = "adc91e9b5f1decaabf6d74dc20a4416f"
