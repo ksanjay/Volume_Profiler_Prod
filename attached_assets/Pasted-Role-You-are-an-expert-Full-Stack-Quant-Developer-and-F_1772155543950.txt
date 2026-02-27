@@ -1,0 +1,51 @@
+Role: You are an expert Full-Stack Quant Developer and Financial Analyst.
+Project: Build a "Liquidity Distribution & Institutional Intent" Web App.
+
+1. Objective
+Create a web application where a user inputs a stock ticker and receives a high-level institutional analysis based on Volume Profile Theory. The app must visualize "Value Areas" and "Points of Control" to determine if a stock is in an institutional "Comfort Zone" or a "Liquidity Gap."
+
+2. Data Acquisition Strategy (Tiered Logic)
+You must fetch Real-Time and Historical OHLCV data. If an API fails or returns a rate-limit error, automatically fallback to the next:
+
+Financial Modeling Prep (FMP): zZ5zECyopZEcPtKvkqlb1R52jv2vFusj
+
+Finnhub: d22igc9r01qr7ajlkob0d22igc9r01qr7ajlkobg
+
+AlphaVantage: JQQUUJQRAX8TLXSM
+
+MarketStack: adc91e9b5f1decaabf6d74dc20a4416f
+
+3. Core Logic & Calculations (The Protocol)
+Do not use TradingView widgets. Use Plotly.js or Recharts for custom visualization.
+
+Volume Profile: Calculate a horizontal histogram of volume at specific price levels (bins) over the last 30–90 days.
+
+Point of Control (POC): Identify the price level with the highest traded volume (The "Magnetic Level").
+
+Value Area (VA): Identify the price range where 70% of the total volume occurred.
+
+Liquidity Gaps (LVN): Identify price zones with significantly lower-than-average volume where price is likely to "teleport."
+
+4. UI/UX: The "Quant" Aesthetic
+Theme: Dark mode, terminal-style typography (e.g., JetBrains Mono or Roboto Mono).
+
+Colors: * Value Area: Muted Blue/Grey.
+
+POC: Bold, neon Red line.
+
+Price Action: Clean hollow candlesticks.
+
+Layout: * Top: Ticker search and "Pulse" (Current Price vs. POC).
+
+Center: Main Chart with the Horizontal Volume Profile overlaid on the right or left Y-axis.
+
+Sidebar/Bottom: "Institutional Narrative" — A plain-English explanation of what the data means (e.g., "Price is currently in a Liquidity Gap; expect rapid movement toward the $150 POC fortress.")
+
+5. The "Lay Person" Recommendation Engine
+Translate the technical "Institutional Liquidity Protocol" into clear advice:
+
+Entry: Recommend "Zone-Based" entries at the "Fortress Edge" (VAH/VAL).
+
+Risk: Suggest Stop-Losses in "Liquidity Vacuums" (LVNs) where institutional defense is absent.
+
+Tone: Authoritative, calm, and educational. Explain why a level matters (e.g., "This is the line in the sand where big banks are defending their positions").
